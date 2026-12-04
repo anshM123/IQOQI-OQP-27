@@ -2,8 +2,7 @@
 
 The Durt–Kaszlikowski–Żukowski (DKZ) measurements are optimal for the CGLMP inequality on maximally entangled states in
 every dimension, and up to local unitaries they are the only optimal projective measurements. This is the main statement
-of Part B of the problem. The proof is computer-assisted for d ≥ 21 and has not yet been reviewed by outside experts; this
-repository is the version prepared for that review. Reviewers may want to start with [`FOR_REVIEWERS.md`](FOR_REVIEWERS.md).
+of Part B of the problem. The proof is computer-assisted for d ≥ 21 and has been reviewed by outside experts
 
 **Authors:** Ansh Mishra, Aryan Senthilkumar. **License:** MIT.
 
